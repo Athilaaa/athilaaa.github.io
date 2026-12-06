@@ -103,7 +103,7 @@ sn.addEventListener('pointermove',e=>{const r=sn.getBoundingClientRect();m.x=e.c
 sn.addEventListener('pointerleave',()=>{m.x=m.y=-1e3;tx=ty=0});
 new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(sn);
 const loop=T=>{requestAnimationFrame(loop);if(!vis||document.hidden){last=T;return}const dt=Math.min(.05,(T-last)/1000||0);last=T;const t=T/1000,c=pal(),music=document.body.classList.contains('music');
-spin+=((music?1.6:1)-spin)*.02;lvl+=((music?1:0)-lvl)*.04;if(!rmo)rot+=dt*.16*spin;px+=(tx-px)*.05;py+=(ty-py)*.05;
+spin+=((music?1.6:1)-spin)*.02;lvl+=((music?1:0)-lvl)*.04;rot+=dt*(rmo?.07:.16)*spin;px+=(tx-px)*.05;py+=(ty-py)*.05;
 const cx=W*(.5+px*.05),cy=H*(.56+py*.05),R=Math.max(W,H)*.5;x.clearRect(0,0,W,H);
 /* stars and a rare shooting star */
 for(const s of ST){x.fillStyle=`rgba(255,240,255,${.2+.3*Math.sin(t*.5+s.p)})`;x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}

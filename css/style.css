@@ -421,7 +421,8 @@ img,svg,canvas,video{max-width:100%}
 .hs{position:absolute;opacity:.7;animation:hsFloat 9s ease-in-out infinite;filter:drop-shadow(0 0 10px #d5b7f566)}
 .hs-planet{width:74px;left:2.5%;top:60%;animation-duration:11s}
 .hs-moon{width:26px;left:39%;top:9%;animation-duration:10s;animation-delay:-3s}
-.hs-const{width:120px;left:41%;top:34%;opacity:.6;animation-duration:13s}
+.hs-const{width:200px;left:39.5%;top:13%;opacity:.85;animation:hsConst 6s ease-in-out infinite;filter:drop-shadow(0 0 6px #d5b7f5aa)}
+@keyframes hsConst{50%{opacity:.6}}
 .hs-comet{width:110px;right:1.5%;top:66%;opacity:.75;animation:hsComet 7s ease-in-out infinite}
 .hs-orb{width:22px;right:3%;top:14%;animation-duration:12s;animation-delay:-5s}
 .hs-spark{width:12px;animation:hsTwinkle 3.6s ease-in-out infinite}
@@ -430,6 +431,6 @@ img,svg,canvas,video{max-width:100%}
 @keyframes hsTwinkle{50%{opacity:.25;transform:scale(.7)}}
 @keyframes hsComet{0%,100%{transform:translate(0,0);opacity:.7}50%{transform:translate(-14px,6px);opacity:.9}}
 @media(max-width:1439px) and (min-width:761px){.hs-planet{left:43%;top:78%;width:66px}.hs-spark.s2{left:38%;top:96%}}
-@media(max-width:1100px){.hs-const,.hs-moon,.hs-spark.s2{display:none}}
-@media(max-width:760px){.hs-planet{width:48px;left:auto;right:3%;top:2%;opacity:.55}.hs-comet,.hs-orb,.hs-spark.s4{display:none}.hs-spark.s1{top:3%}}
+@media(max-width:1100px){.hs-moon,.hs-spark.s2{display:none}.hs-const{width:150px;left:40%;top:6%}}
+@media(max-width:760px){.hs-planet{width:48px;left:auto;right:3%;top:2%;opacity:.55}.hs-comet,.hs-orb,.hs-spark.s4{display:none}.hs-spark.s1{top:3%}.hs-planet{display:none}.hs-const{width:96px;left:auto;right:2%;top:1%;opacity:.7}}
 @media(prefers-reduced-motion:reduce){.hs{animation:none}}
