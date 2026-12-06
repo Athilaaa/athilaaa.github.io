@@ -402,3 +402,17 @@ img,svg,canvas,video{max-width:100%}
 .project-art .arttext{z-index:2;text-shadow:0 1px 6px #000c}
 .project:hover .project-shot{transform:scale(1.04)}
 .projects .project .project-art{height:170px}
+/* resume shortcut in the top nav */
+.nav a.nav-cv{border:1px solid #d5b7f5;border-radius:999px;padding:5px 11px;margin-top:-6px;color:#1a1324;background:#d5b7f5}
+.nav a.nav-cv:hover{background:transparent;color:#d5b7f5}
+/* phones: shorter decorative scene so projects appear sooner */
+@media(max-width:560px){.mood-scene{min-height:0!important;height:380px!important}}
+/* calmer Spotify card: softer play button, no pulsing */
+.sp-card .sp-play,.sp-card:not(.docked) .sp-play{width:46px;height:46px;animation:none!important;background:#efe4ff1f;color:#efe4ff;border:1px solid #efe4ff55;box-shadow:none;backdrop-filter:blur(6px)}
+.sp-card .sp-play:hover{transform:none;background:#efe4ff33}
+.sp-card.playing .sp-play{background:#1ed76026;border-color:#1ed760aa;color:#b9f5cf}
+.sp-card .sp-play svg{width:18px;height:18px}
+.sp-card:not(.playing):not(.docked),.sp-card:not(.playing) .sp-sub{animation:none!important}
+@media(max-width:560px){.sp-card .sp-play,.sp-card:not(.docked) .sp-play{width:40px;height:40px}}
+/* cosmic vinyl: the ring of text replaces the corner labels */
+.mood-scene .scene-top{visibility:hidden}
