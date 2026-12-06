@@ -396,3 +396,9 @@ img,svg,canvas,video{max-width:100%}
 .edu .edu-rule{height:1px;background:#3b2d47;margin:20px 0 18px}
 .edu .edu-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:18px}
 .edu .edu-btns .btn{display:inline-block}
+
+/* project card UI mockups */
+.project-art .project-shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;z-index:1;transition:transform .5s}
+.project-art .arttext{z-index:2;text-shadow:0 1px 6px #000c}
+.project:hover .project-shot{transform:scale(1.04)}
+.projects .project .project-art{height:170px}
