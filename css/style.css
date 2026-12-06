@@ -421,8 +421,10 @@ img,svg,canvas,video{max-width:100%}
 .hs{position:absolute;opacity:.7;animation:hsFloat 9s ease-in-out infinite;filter:drop-shadow(0 0 10px #d5b7f566)}
 .hs-planet{width:74px;left:2.5%;top:60%;animation-duration:11s}
 .hs-moon{width:26px;left:39%;top:9%;animation-duration:10s;animation-delay:-3s}
-.hs-const{width:200px;left:39.5%;top:13%;opacity:.85;animation:hsConst 6s ease-in-out infinite;filter:drop-shadow(0 0 6px #d5b7f5aa)}
-@keyframes hsConst{50%{opacity:.6}}
+.hs-const{width:340px;left:calc(50% - 50vw + max(5vw,(100vw - 1320px)/2 + 66px) + 120px);top:5%;opacity:.42;animation:hsConst 7s ease-in-out infinite;filter:drop-shadow(0 0 6px #d5b7f5aa)}
+.hs-orbit{width:min(1100px,90vw);height:260px;left:-6%;top:26%;opacity:.35;transform:rotate(-10deg);animation:none;filter:none}
+.hs-bigplanet{width:230px;left:calc(50% - 50vw + max(5vw,(100vw - 1320px)/2 + 66px) + 290px);top:57%;opacity:.22;animation-duration:16s;filter:blur(.3px)}
+@keyframes hsConst{50%{opacity:.28}}
 .hs-comet{width:110px;right:1.5%;top:66%;opacity:.75;animation:hsComet 7s ease-in-out infinite}
 .hs-orb{width:22px;right:3%;top:14%;animation-duration:12s;animation-delay:-5s}
 .hs-spark{width:12px;animation:hsTwinkle 3.6s ease-in-out infinite}
@@ -431,6 +433,6 @@ img,svg,canvas,video{max-width:100%}
 @keyframes hsTwinkle{50%{opacity:.25;transform:scale(.7)}}
 @keyframes hsComet{0%,100%{transform:translate(0,0);opacity:.7}50%{transform:translate(-14px,6px);opacity:.9}}
 @media(max-width:1439px) and (min-width:761px){.hs-planet{left:43%;top:78%;width:66px}.hs-spark.s2{left:38%;top:96%}}
-@media(max-width:1100px){.hs-moon,.hs-spark.s2{display:none}.hs-const{width:150px;left:40%;top:6%}}
-@media(max-width:760px){.hs-planet{width:48px;left:auto;right:3%;top:2%;opacity:.55}.hs-comet,.hs-orb,.hs-spark.s4{display:none}.hs-spark.s1{top:3%}.hs-planet{display:none}.hs-const{width:96px;left:auto;right:2%;top:1%;opacity:.7}}
+@media(max-width:1100px){.hs-moon,.hs-spark.s2{display:none}.hs-const{width:280px}.hs-bigplanet{width:180px}}
+@media(max-width:760px){.hs-planet{width:48px;left:auto;right:3%;top:2%;opacity:.55}.hs-comet,.hs-orb,.hs-spark.s4{display:none}.hs-spark.s1{top:3%}.hs-planet{display:none}.hs-const{width:230px;left:auto;right:-8px;top:2%;opacity:.38}.hs-bigplanet{width:150px;left:auto;right:-30px;top:44%;opacity:.18}.hs-orbit{width:140vw;left:-30vw;top:18%;opacity:.3}}
 @media(prefers-reduced-motion:reduce){.hs{animation:none}}
