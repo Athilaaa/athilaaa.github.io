@@ -505,3 +505,10 @@ html{scrollbar-color:#e9a9bd #000}
 /* project cards: pink border all round */
 .project{border:1px solid #f2bccb99!important;border-top:2px solid #f2bccb!important;transition:border-color .25s,box-shadow .25s}
 .project:hover{border-color:#f2bccb!important;box-shadow:0 0 30px #f2bccb33}
+
+/* bubble fonts: DynaPuff for the name, Bagel Fat One for section titles */
+.hero-name{font-family:'DynaPuff','Big Shoulders Display',sans-serif!important;font-weight:700!important;letter-spacing:.005em!important;line-height:.98!important;font-size:clamp(46px,21cqw,140px)!important;background:linear-gradient(180deg,#ffeef3 0%,#f7c6d5 38%,#ea9ab5 72%,#cf7896 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;text-shadow:none!important;filter:url(#puff);padding:.04em .04em .1em;margin-left:-.04em!important}
+.hero-name .outline{font-family:'DynaPuff','Big Shoulders Display',sans-serif!important;font-weight:700!important;letter-spacing:.005em!important;background:linear-gradient(180deg,#fffbea 0%,#f8edc6 40%,#f2c3cf 78%,#df92ad 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+@media(max-width:760px){.hero-name{font-size:clamp(52px,19vw,104px)!important}}
+.section-head h2{font-family:'Bagel Fat One','DM Sans',sans-serif!important;font-weight:400!important;letter-spacing:.01em!important;line-height:1.08!important;background:linear-gradient(180deg,#ffeef3 0%,#f7c6d5 40%,#e8a0b8 75%,#d0809b 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:url(#puffSoft);padding:.04em .03em .14em}
+.section-head h2 .dot{color:#f3ecbf!important;-webkit-text-fill-color:#f3ecbf}
