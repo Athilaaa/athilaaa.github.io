@@ -543,7 +543,7 @@ html{scrollbar-color:#e9a9bd #000}
 #bloom .shoot{position:absolute;top:12%;left:62%;width:170px;height:1.5px;border-radius:2px;background:linear-gradient(90deg,transparent,#f6cfda,#fffaf0);box-shadow:0 0 10px #f2a7bd;opacity:0;transform:rotate(18deg);animation:shoot 14s ease-in infinite 3s}
 @keyframes shoot{0%,88%{opacity:0;translate:0 0}90%{opacity:1}97%{opacity:0;translate:380px 125px}100%{opacity:0;translate:380px 125px}}
 @media (max-width:700px){#bloom .bsilk .glow{display:none}#bloom .neb{filter:blur(40px)}}
-@media (prefers-reduced-motion:reduce){#bloom *{animation:none!important}}
+@media (prefers-reduced-motion:reduce){#bloom *:not(.ps){animation:none!important}}
 /* heading full stops: plain pink dot, not the glowing status light */
 .section-head h2 .dot{display:inline!important;width:auto!important;height:auto!important;background:none!important;box-shadow:none!important;border-radius:0!important;color:#efbccb!important;-webkit-text-fill-color:#efbccb!important;animation:none!important;margin:0!important}
 
@@ -723,3 +723,12 @@ html,body{overflow-x:clip}
 #bloom .ps4{top:64%;left:20%;transform:rotate(12deg);animation:shoot 12s ease-in infinite 3.2s;width:100px}
 #bloom .ps5{top:44%;left:62%;transform:rotate(20deg);animation:shoot 17s ease-in infinite 11s;width:120px}
 @media (max-width:900px){#bloom .ps3,#bloom .ps5{display:none}}
+
+/* pink shooting stars: bigger, brighter, longer streak, play even with reduced motion */
+@keyframes psShoot{0%,78%{opacity:0;translate:0 0}80%{opacity:1}95%{opacity:.9}98%,100%{opacity:0;translate:460px 165px}}
+#bloom .ps{width:190px;height:2.2px;border-radius:2px;background:linear-gradient(90deg,transparent,#f29bbd 40%,#ffd3e2 85%,#fff);box-shadow:0 0 14px 1px #f29bbdcc,0 0 4px #ffd0e0}
+#bloom .ps1{animation:psShoot 8s ease-in infinite 1s}
+#bloom .ps2{animation:psShoot 10s ease-in infinite 3.5s}
+#bloom .ps3{animation:psShoot 11s ease-in infinite 6s}
+#bloom .ps4{animation:psShoot 9s ease-in infinite 2.2s}
+#bloom .ps5{animation:psShoot 12s ease-in infinite 8s}
