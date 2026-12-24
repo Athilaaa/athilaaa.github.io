@@ -707,3 +707,19 @@ html,body{overflow-x:clip}
 .hero-space .la-hero{opacity:.5}
 .la-projects{opacity:.55}.la-design{opacity:.5}.la-resume,.la-contact{opacity:.4}
 @media (max-width:900px){.hero-space .la-hero{opacity:.32}.la-sec{opacity:.3}}
+
+/* front page: lilies only peek from the corners */
+.hero-space .la-hero{width:230px;left:-30px;top:auto;bottom:-120px;opacity:.38}
+.hero-space .la-hero2{width:250px;right:-60px;top:-40px;opacity:.4;transform:scaleX(-1)}
+.hero-space .ss-h1{display:none}
+.hero-space .ss-h2{display:none}
+@media (max-width:1180px){.hero-space .la-hero{left:-50px}}
+@media (max-width:900px){.hero-space .la-hero{width:150px;left:-40px;right:auto;bottom:-70px;top:auto;opacity:.3}.hero-space .la-hero2{width:150px;right:-50px;top:40px;opacity:.3}}
+/* pink shooting stars drifting through the middle */
+#bloom .ps{width:140px;height:1.6px;background:linear-gradient(90deg,transparent,#f6a6c4,#ffe6ef);box-shadow:0 0 10px #f29bbd,0 0 3px #ffd0e0}
+#bloom .ps1{top:34%;left:28%;transform:rotate(22deg);animation:shoot 11s ease-in infinite 1.5s}
+#bloom .ps2{top:52%;left:46%;transform:rotate(16deg);animation:shoot 13s ease-in infinite 5s;width:110px}
+#bloom .ps3{top:24%;left:52%;transform:rotate(28deg);animation:shoot 15s ease-in infinite 8.5s}
+#bloom .ps4{top:64%;left:20%;transform:rotate(12deg);animation:shoot 12s ease-in infinite 3.2s;width:100px}
+#bloom .ps5{top:44%;left:62%;transform:rotate(20deg);animation:shoot 17s ease-in infinite 11s;width:120px}
+@media (max-width:900px){#bloom .ps3,#bloom .ps5{display:none}}
