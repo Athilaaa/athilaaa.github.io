@@ -516,3 +516,71 @@ html{scrollbar-color:#e9a9bd #000}
 /* name in the same pink as the vinyl record */
 .hero-name{background:linear-gradient(180deg,#fdeaf0 0%,#f6cfda 34%,#efbccb 60%,#e3a3b8 84%,#d993ab 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
 .hero-name .outline{background:linear-gradient(180deg,#fdeaf0 0%,#f6cfda 34%,#efbccb 60%,#e3a3b8 84%,#d993ab 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+
+/* soft-bloom background: nebula glow, silk light swirls, sparkles, shooting star */
+#bloom{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bloom svg{position:absolute;inset:0;width:100%;height:100%}
+#bloom .neb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.24;animation:nebDrift 38s ease-in-out infinite alternate}
+#bloom .n1{width:46vw;height:40vw;right:-14vw;top:-12vw;background:radial-gradient(circle,#f2a7bd,transparent 68%)}
+#bloom .n2{width:42vw;height:38vw;left:-16vw;bottom:-14vw;background:radial-gradient(circle,#e08aa6,transparent 68%);animation-duration:46s;animation-delay:-12s}
+#bloom .n3{width:30vw;height:26vw;left:38vw;top:44vh;background:radial-gradient(circle,#f6cfda,transparent 70%);opacity:.09;animation-duration:54s}
+@keyframes nebDrift{to{transform:translate(4vw,3vh) scale(1.12)}}
+#bloom .bsilk path{fill:none;stroke-linecap:round}
+#bloom .bsilk .glow{stroke:#f2a7bd;stroke-width:7;opacity:.22;filter:url(#silkBlur)}
+#bloom .bsilk .line{stroke:url(#silkG);stroke-width:1.2;opacity:.55}
+#bloom .bsilk .run{stroke:#fff6f0;stroke-width:1.8;stroke-dasharray:6 94;opacity:.75;animation:silkRun 9s linear infinite}
+#bloom .bsilk-b .run{animation-duration:12s;animation-delay:-4s}
+#bloom .bsilk-c .run{animation-duration:10.5s;animation-delay:-7s}
+#bloom .bsilk{transform-box:fill-box;transform-origin:center;animation:silkSway 22s ease-in-out infinite alternate}
+#bloom .bsilk-b{animation-duration:28s}#bloom .bsilk-c{animation-duration:25s;animation-delay:-9s}
+@keyframes silkRun{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes silkSway{to{transform:rotate(3deg) translateY(10px)}}
+#bloom .tw{fill:#f8eed0;animation:tw 5s ease-in-out infinite}
+#bloom .tw:nth-child(3n){fill:#f4bccb}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.85}}
+#bloom .spk{fill:#fff8ee;filter:drop-shadow(0 0 4px #f6cfda) drop-shadow(0 0 10px #f2a7bd);transform-box:fill-box;transform-origin:center;animation:spk 4.5s ease-in-out infinite}
+@keyframes spk{0%,100%{opacity:.25;scale:.6}50%{opacity:1;scale:1}}
+#bloom .shoot{position:absolute;top:12%;left:62%;width:170px;height:1.5px;border-radius:2px;background:linear-gradient(90deg,transparent,#f6cfda,#fffaf0);box-shadow:0 0 10px #f2a7bd;opacity:0;transform:rotate(18deg);animation:shoot 14s ease-in infinite 3s}
+@keyframes shoot{0%,88%{opacity:0;translate:0 0}90%{opacity:1}97%{opacity:0;translate:380px 125px}100%{opacity:0;translate:380px 125px}}
+@media (max-width:700px){#bloom .bsilk .glow{display:none}#bloom .neb{filter:blur(40px)}}
+@media (prefers-reduced-motion:reduce){#bloom *{animation:none!important}}
+/* heading full stops: plain pink dot, not the glowing status light */
+.section-head h2 .dot{display:inline!important;width:auto!important;height:auto!important;background:none!important;box-shadow:none!important;border-radius:0!important;color:#efbccb!important;-webkit-text-fill-color:#efbccb!important;animation:none!important;margin:0!important}
+
+/* hero: glowing flowers + silk swirls instead of planets / Pisces */
+.hero-space .flowerfield{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
+.hero-space .ff{transform-box:fill-box;transform-origin:50% 100%;animation:ffSway 9s ease-in-out infinite alternate}
+.hero-space .ff2{animation-duration:11s;animation-delay:-4s}.hero-space .ff3{animation-duration:7s;animation-delay:-2s}
+@keyframes ffSway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.hero-space .fsilk{stroke-dasharray:7 93;animation:none}
+.hero-space .fsilk{stroke-dasharray:none}
+#bloom .tw:nth-child(3n){fill:#f8eed0}
+@media (max-width:900px){.hero-space .flowerfield{opacity:.3}.hero-space .ff1{display:none}}
+@media (prefers-reduced-motion:reduce){.hero-space .ff{animation:none}}
+
+/* section flower sprigs */
+.section{position:relative;isolation:isolate}
+.sprig{position:absolute;z-index:-1;pointer-events:none;width:250px;height:auto;opacity:.55}
+.sprig-projects{left:-150px;bottom:-60px}
+.sprig-design{right:-150px;top:30px}
+.sprig-resume{left:-150px;top:40px}
+.sprig-contact{right:-150px;bottom:-20px}
+@media (max-width:900px){.sprig{width:150px;opacity:.35}.sprig-projects,.sprig-resume{left:-70px}.sprig-design,.sprig-contact{right:-70px}}
+/* "press play" doodle */
+.play-hint{position:absolute;left:calc(100% - 4px);top:-14px;width:170px;pointer-events:none;z-index:12;transition:opacity .5s}
+.ph-arrow{position:absolute;left:-36px;top:-28px;width:96px;height:72px;filter:drop-shadow(0 0 6px #f2a7bd88);animation:phNudge 2.4s ease-in-out infinite}
+.ph-text{position:absolute;left:42px;top:24px;font:600 25px/1.02 Caveat,'Comic Sans MS',cursive;color:#f6cfda;transform:rotate(-6deg);text-shadow:0 0 12px #f2a7bd66;white-space:nowrap}
+@keyframes phNudge{0%,100%{transform:translate(0,0)}50%{transform:translate(-5px,-4px)}}
+.sp-slot:has(.sp-play[aria-pressed="true"]) .play-hint{opacity:0}
+.sp-play[aria-pressed="false"]{animation:playPulse 2s ease-out infinite!important}
+@keyframes playPulse{0%{box-shadow:0 0 0 0 #f4bccbaa}70%{box-shadow:0 0 0 14px #f4bccb00}100%{box-shadow:0 0 0 0 #f4bccb00}}
+@media (prefers-reduced-motion:reduce){.ph-arrow,.sp-play{animation:none!important}}
+
+.play-hint{left:calc(100% + 2px);top:112px}
+.ph-arrow{left:-40px;top:-82px;width:100px;height:80px}
+.ph-text{left:14px;top:-6px;font-size:27px;color:#f7d3de}
+@media (max-width:1180px){.play-hint{top:118px}}
+@media (max-width:900px){.play-hint{left:auto;right:6px;top:-62px;width:auto}.ph-text{position:static;display:block;text-align:right;font-size:23px;transform:rotate(-3deg)}.ph-text br{display:none}.ph-arrow{left:auto;right:-6px;top:22px;width:46px;height:44px;transform:none;rotate:0deg}}
+
+.sprig-design{top:auto;bottom:-30px}
+@media (max-width:900px){.play-hint{top:-50px;right:0}.ph-text{background:#0b0709e6;border:1px solid #f4bccb55;border-radius:999px;padding:4px 14px 6px;font-size:21px;transform:rotate(-3deg)}.ph-arrow{display:none}}
