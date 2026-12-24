@@ -732,3 +732,14 @@ html,body{overflow-x:clip}
 #bloom .ps3{animation:psShoot 11s ease-in infinite 6s}
 #bloom .ps4{animation:psShoot 9s ease-in infinite 2.2s}
 #bloom .ps5{animation:psShoot 12s ease-in infinite 8s}
+
+/* pink shooting stars on their own layer above the page, so they read in the middle */
+#shooting{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+#shooting .ps{position:absolute;width:200px;height:2.2px;border-radius:2px;opacity:0;background:linear-gradient(90deg,transparent,#f29bbd 40%,#ffd3e2 85%,#fff);box-shadow:0 0 14px 1px #f29bbdcc,0 0 4px #ffd0e0;transform:rotate(20deg)}
+#shooting .ps1{top:30%;left:22%;animation:psShoot 7s ease-in infinite .8s}
+#shooting .ps2{top:50%;left:40%;transform:rotate(15deg);animation:psShoot 9s ease-in infinite 3s}
+#shooting .ps3{top:18%;left:48%;transform:rotate(26deg);animation:psShoot 10s ease-in infinite 5.5s}
+#shooting .ps4{top:62%;left:16%;transform:rotate(12deg);animation:psShoot 8s ease-in infinite 2s}
+#shooting .ps5{top:40%;left:58%;animation:psShoot 11s ease-in infinite 7s}
+#shooting .ps6{top:72%;left:44%;transform:rotate(18deg);animation:psShoot 12s ease-in infinite 9.5s}
+@media (max-width:900px){#shooting .ps{width:120px}#shooting .ps{left:10%!important}#shooting .ps5,#shooting .ps6{display:none}}
