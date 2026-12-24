@@ -494,3 +494,14 @@ html,body{background:#000!important}
 ::selection{background:#f2bccb;color:#1a0f15}
 html{scrollbar-color:#e9a9bd #000}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#000}::-webkit-scrollbar-thumb{background:#e9a9bd;border-radius:10px}
+
+/* pink headings */
+.hero-name{color:#f4bccb!important;text-shadow:0 0 40px #f2bccb40!important}
+.section-head h2{color:#f4bccb}
+.section-head h2 .dot{color:#f3ecbf}
+/* Spotify card: lighter cream-pink with a sticker border so it stands apart from the record */
+.sp-card{background:linear-gradient(135deg,#fff3f6,#f7d3dd 50%,#fde6ec 75%,#f1c3d0)!important;border:3px solid #120c10!important}
+.hero-visual-column .sp-card{box-shadow:0 0 0 1.5px #fbe0e8,0 0 0 7px #00000080,0 30px 70px #000!important}
+/* project cards: pink border all round */
+.project{border:1px solid #f2bccb99!important;border-top:2px solid #f2bccb!important;transition:border-color .25s,box-shadow .25s}
+.project:hover{border-color:#f2bccb!important;box-shadow:0 0 30px #f2bccb33}
