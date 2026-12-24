@@ -743,3 +743,9 @@ html,body{overflow-x:clip}
 #shooting .ps5{top:40%;left:58%;animation:psShoot 11s ease-in infinite 7s}
 #shooting .ps6{top:72%;left:44%;transform:rotate(18deg);animation:psShoot 12s ease-in infinite 9.5s}
 @media (max-width:900px){#shooting .ps{width:120px}#shooting .ps{left:10%!important}#shooting .ps5,#shooting .ps6{display:none}}
+/* smaller, corner-tucked lilies in Projects + art gallery */
+.la-projects{width:230px;right:-110px;top:-30px;opacity:.42}
+.la-design{width:230px;left:-110px;top:-20px;opacity:.4}
+@media (max-width:900px){.la-projects,.la-design{width:140px;opacity:.28}.la-projects{right:-70px}.la-design{left:-70px}}
+
+#shooting,#bloom .shoot,#bloom .ps{display:none!important}
