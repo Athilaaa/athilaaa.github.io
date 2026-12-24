@@ -584,3 +584,59 @@ html{scrollbar-color:#e9a9bd #000}
 
 .sprig-design{top:auto;bottom:-30px}
 @media (max-width:900px){.play-hint{top:-50px;right:0}.ph-text{background:#0b0709e6;border:1px solid #f4bccb55;border-radius:999px;padding:4px 14px 6px;font-size:21px;transform:rotate(-3deg)}.ph-arrow{display:none}}
+
+/* bottom flower gardens (replace scattered flowers) */
+.hero-space .garden{position:absolute;left:0;bottom:0;width:100%;height:auto;opacity:.9}
+.garden-foot{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;z-index:-1;pointer-events:none;opacity:.75}
+#contact{overflow:hidden}
+@media (max-width:900px){.hero-space .garden{height:150px;object-fit:cover;object-position:50% 100%;opacity:.85}.garden-foot{opacity:.5}}
+/* play arrow: visible on pink and black */
+.ph-arrow{left:-46px;top:-92px;width:110px;height:92px;filter:drop-shadow(0 0 8px #f6cfda99)}
+.ph-text{color:#fdf3d8;text-shadow:0 0 14px #f2a7bd88,0 2px 0 #120a0e}
+
+.ph-arrow{filter:drop-shadow(0 0 6px #e8729b88)}
+.ph-text{text-shadow:0 0 14px #f2a7bd88}
+
+/* glass flowers drifting through the black space */
+.section{position:relative;isolation:isolate}
+.glassfl{position:absolute;pointer-events:none;height:auto;z-index:-1}
+.hero-space .gf-hero{width:900px;left:calc(50% - 720px + 0px);top:-120px;opacity:.95}
+.hero-space .gf-hero2{width:360px;right:-40px;top:-30px;opacity:.7;transform:scaleX(-1) rotate(18deg)}
+.gf-proj{width:620px;right:-260px;top:-150px;opacity:.75;transform:scaleX(-1) rotate(-8deg)}
+.gf-design{width:760px;left:-330px;top:-170px;opacity:.7;transform:rotate(-6deg)}
+.gf-resume{width:440px;right:-200px;top:20px;opacity:.6;transform:scaleX(-1) rotate(10deg)}
+.gf-contact{width:640px;left:-280px;top:-120px;opacity:.6}
+@media (max-width:1180px){.hero-space .gf-hero{width:760px;left:calc(50% - 560px)}}
+@media (max-width:900px){.hero-space .gf-hero{width:150vw;left:-25vw;top:-60px;opacity:.6}.hero-space .gf-hero2{display:none}.gf-proj,.gf-design,.gf-resume,.gf-contact{width:110vw;opacity:.4}.gf-proj,.gf-resume{right:-50vw}.gf-design,.gf-contact{left:-50vw}}
+.glassfl{filter:drop-shadow(0 0 22px #ff9ec04d) brightness(1.12)}
+.hero-space .gf-hero{left:calc(50% - 680px);top:-175px;opacity:1}
+.gf-proj{opacity:.9}.gf-design{opacity:.85}.gf-resume,.gf-contact{opacity:.75}
+@media (max-width:1180px){.hero-space .gf-hero{left:calc(50% - 540px)}}
+@media (max-width:900px){.hero-space .gf-hero{left:-25vw;top:-80px;opacity:.6}}
+
+/* big top flower lower, in the middle gap */
+.hero-space .gf-hero{left:calc(50% - 650px);top:-20px}
+@media (max-width:1180px){.hero-space .gf-hero{left:calc(50% - 520px);top:-10px}}
+@media (max-width:900px){.hero-space .gf-hero{left:-25vw;top:-40px}}
+/* tiny glass flowers here and there */
+.minifl{position:absolute;pointer-events:none;height:auto;z-index:-1;opacity:.8;filter:drop-shadow(0 0 10px #ff9ec055);animation:mfFloat 10s ease-in-out infinite alternate}
+@keyframes mfFloat{from{translate:0 -5px;rotate:-6deg}to{translate:0 6px;rotate:6deg}}
+.mf-h1{width:90px;left:calc(50% - 400px);top:40px;animation-delay:-3s}
+.mf-h2{width:70px;left:calc(50% - 60px);bottom:40px;animation-delay:-6s}
+.mf-h3{width:80px;right:2%;bottom:70px;transform:scaleX(-1)}
+.mf-p1{width:80px;left:46%;top:40px;animation-delay:-2s}
+.mf-d1{width:90px;right:2%;bottom:40px;transform:scaleX(-1);animation-delay:-5s}
+.mf-r1{width:70px;left:-40px;bottom:60px;animation-delay:-7s}
+.mf-r2{width:60px;right:30%;top:30px}
+.mf-c1{width:80px;right:-30px;bottom:110px;transform:scaleX(-1);animation-delay:-4s}
+@media (max-width:900px){.minifl{width:56px!important;opacity:.6}.mf-h1{left:auto;right:6%;top:200px}.mf-h2{left:10%}.mf-r1{left:-10px}.mf-c1{right:0}}
+@media (prefers-reduced-motion:reduce){.minifl{animation:none}}
+
+/* big top flower fully visible, left of the vinyl */
+.hero-space .gf-hero{width:760px;left:calc(50% - 650px);top:104px}
+@media (max-width:1180px){.hero-space .gf-hero{width:620px;left:calc(50% - 530px);top:80px}}
+@media (max-width:900px){.hero-space .gf-hero{width:150vw;left:-25vw;top:-40px}}
+/* summary: plain like before, just bigger */
+.hero .lead{max-width:560px;font-size:clamp(18px,1.85vw,23px);line-height:1.6;color:#e6d6da}
+.hero .lead strong{color:#fff6f0}
+.hero .lead{text-shadow:0 0 10px #000,0 0 22px #000}
