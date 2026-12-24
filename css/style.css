@@ -640,3 +640,70 @@ html{scrollbar-color:#e9a9bd #000}
 .hero .lead{max-width:560px;font-size:clamp(18px,1.85vw,23px);line-height:1.6;color:#e6d6da}
 .hero .lead strong{color:#fff6f0}
 .hero .lead{text-shadow:0 0 10px #000,0 0 22px #000}
+
+/* big flower up behind "LA" */
+.hero-space .gf-hero{width:760px;left:calc(50% - 675px);top:-25px}
+@media (max-width:1180px){.hero-space .gf-hero{width:620px;left:calc(50% - 560px);top:-20px}}
+@media (max-width:900px){.hero-space .gf-hero{width:150vw;left:-25vw;top:-40px}}
+/* flowing side swirls (reference style) */
+.swirl{position:absolute;pointer-events:none;z-index:-1;height:auto;opacity:.75}
+.hero-space .sw-hl{width:380px;left:-90px;bottom:-40px}
+.hero-space .sw-hr{width:360px;right:-120px;top:-40px;transform:rotate(180deg);opacity:.55}
+.sw-p{width:420px;right:-300px;top:-40px}
+.sw-d{width:440px;left:-320px;top:10px}
+.sw-r{width:400px;right:-290px;top:60px;opacity:.6}
+.sw-c{width:420px;left:-300px;top:-60px;opacity:.6}
+@media (max-width:900px){.swirl{width:220px!important;opacity:.4}.hero-space .sw-hr{display:none}.sw-p,.sw-r{right:-150px}.sw-d,.sw-c{left:-150px}.hero-space .sw-hl{left:-80px}}
+.sw-p{right:-210px}.sw-d{left:-220px}.sw-r{right:-200px}.sw-c{left:-210px}
+
+/* glass orchid scenes (reference style) */
+.bloomscene{position:absolute;pointer-events:none;z-index:-1;object-fit:cover}
+.hero-space .bs-hero{inset:0;width:100%;height:100%}
+.bs-sec{left:calc(50% - 50vw);width:100vw;top:-80px;height:900px;opacity:.85}
+.bs-resume,.bs-contact{opacity:.6}
+@media (max-width:900px){.hero-space .bs-hero{opacity:.55;object-position:40% 0}.bs-sec{height:700px;opacity:.45}}
+.section-note,.kicker{text-shadow:0 0 8px #000,0 0 18px #000}
+.bs-sec{max-width:none}
+
+.hero-space .bs-hero{opacity:1}
+.bs-sec{opacity:.9}.bs-resume,.bs-contact{opacity:.65}
+@media (max-width:900px){.hero-space .bs-hero{opacity:.5;object-position:50% 0}.bs-sec{opacity:.45}}
+/* frosted glass cards over the lilies (like the reference) */
+.project{background:linear-gradient(160deg,#160c12e8,#0a0608e0)!important;backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2)}
+.panel,.artist-card{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-space .bs-hero{opacity:.9}
+
+/* glowing x-ray lilies (generated art, transparent) */
+.lilyart{position:absolute;pointer-events:none;z-index:-1;height:auto;max-width:none;filter:drop-shadow(0 0 18px #ff9cc244);animation:lilySway 12s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes lilySway{from{rotate:-1.2deg}to{rotate:1.2deg}}
+.hero-space .la-hero{width:340px;left:calc(50% - 250px);top:40px}
+.la-projects{width:400px;right:-170px;top:-60px;opacity:.9}
+.la-design{width:400px;left:-170px;top:-40px;opacity:.85;transform:scaleX(-1)}
+.la-resume{width:300px;right:-150px;top:40px;opacity:.6}
+.la-contact{width:320px;left:-160px;top:-40px;opacity:.6;transform:scaleX(-1)}
+@media (max-width:1180px){.hero-space .la-hero{width:280px;left:calc(50% - 200px)}}
+@media (max-width:900px){.hero-space .la-hero{width:62vw;left:auto;right:-14vw;top:120px;opacity:.5}.la-sec{width:200px;opacity:.4}.la-projects,.la-resume{right:-90px}.la-design,.la-contact{left:-90px}}
+@media (prefers-reduced-motion:reduce){.lilyart{animation:none}}
+.lilyart{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+
+/* hero lily: a little left and more see-through */
+.hero-space .la-hero{left:calc(50% - 300px);opacity:.72}
+@media (max-width:1180px){.hero-space .la-hero{left:calc(50% - 250px)}}
+@media (max-width:900px){.hero-space .la-hero{left:auto;right:-8vw;opacity:.42}}
+/* coded sparkle swirls in empty spaces */
+.spkswirl{position:absolute;pointer-events:none;z-index:-1;height:auto;max-width:none;opacity:.85}
+.hero-space .ss-h1{width:440px;right:-30px;top:-6px}
+.hero-space .ss-h2{width:400px;left:-70px;bottom:-110px;transform:scaleX(-1)}
+.hero-space .ss-h3{width:150px;right:-50px;top:470px}
+.ss-p{width:520px;left:-120px;bottom:-90px}
+.ss-d{width:420px;right:-90px;bottom:-60px}
+.ss-r{width:170px;left:-150px;top:60px}
+.ss-c{width:460px;right:-140px;bottom:10px;transform:scaleX(-1)}
+@media (max-width:900px){.spkswirl{opacity:.55}.hero-space .ss-h1{width:260px;right:-40px}.hero-space .ss-h3{display:none}.ss-p,.ss-c,.ss-d,.hero-space .ss-h2{width:260px}.ss-r{width:110px;left:-80px}}
+html,body{overflow-x:clip}
+.ss-p{left:auto;right:12%;bottom:-70px}
+/* lilies: more see-through, melting into the black */
+.lilyart{filter:drop-shadow(0 0 14px #ff9cc22e)}
+.hero-space .la-hero{opacity:.5}
+.la-projects{opacity:.55}.la-design{opacity:.5}.la-resume,.la-contact{opacity:.4}
+@media (max-width:900px){.hero-space .la-hero{opacity:.32}.la-sec{opacity:.3}}
