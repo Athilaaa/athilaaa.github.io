@@ -512,3 +512,10 @@ html{scrollbar-color:#e9a9bd #000}
 @media(max-width:760px){.hero-name{font-size:clamp(52px,19vw,104px)!important}}
 .section-head h2{font-family:'Bagel Fat One','DM Sans',sans-serif!important;font-weight:400!important;letter-spacing:.01em!important;line-height:1.08!important;background:linear-gradient(180deg,#ffeef3 0%,#f7c6d5 40%,#e8a0b8 75%,#d0809b 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;filter:url(#puffSoft);padding:.04em .03em .14em}
 .section-head h2 .dot{color:#f3ecbf!important;-webkit-text-fill-color:#f3ecbf}
+
+/* chrome name: pink and lavender liquid metal, with a slow shine sweeping across */
+.hero-name{background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.95) 48%,transparent 56%) 0 0/250% 50% repeat-y,linear-gradient(180deg,#ffffff 0%,#ffe1ec 14%,#f2a9c8 30%,#c99be0 40%,#2a0f24 47%,#5b2550 51%,#d07bab 58%,#ffc6dc 70%,#fff0f6 82%,#e6a0c4 92%,#a06aa6 100%) 0 0/100% 50% repeat-y!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;filter:url(#puff)!important;animation:chromeShine 6s ease-in-out infinite}
+.hero-name .outline{display:inline-block;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.95) 48%,transparent 56%) 0 0/250% 100% no-repeat,linear-gradient(180deg,#ffffff 0%,#ffe1ec 14%,#f2a9c8 30%,#c99be0 40%,#2a0f24 47%,#5b2550 51%,#d07bab 58%,#ffc6dc 70%,#fff0f6 82%,#e6a0c4 92%,#a06aa6 100%) 0 0/100% 100% no-repeat!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:chromeShine 6s ease-in-out infinite;animation-delay:.35s}
+@keyframes chromeShine{0%,55%{background-position:160% 0,0 0}85%,100%{background-position:-60% 0,0 0}}
+@media(max-width:760px){.hero-name{filter:url(#puffSm)!important}}
+@media(prefers-reduced-motion:reduce){.hero-name,.hero-name .outline{animation:none}}
